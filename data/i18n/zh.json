@@ -6,7 +6,7 @@
     },
     "publications": {
       "title": "发表论文 — 王林 (Lin Wang)",
-      "description": "王林完整学术论文列表（2020–2026年共35篇，含15篇一作/共一/共通讯），支持方向筛选、全文检索与BibTeX一键复制。"
+      "description": "王林完整学术论文列表（2020–2026年共36篇，含15篇一作/共一/共通讯），支持方向筛选、全文检索与BibTeX一键复制。"
     },
     "notFound": {
       "title": "页面未找到 — 王林 (Lin Wang)",
@@ -59,14 +59,14 @@
       "titleHtml": "王林 <span class=\"hero-name-alt\" lang=\"en\">Lin Wang</span>",
       "statement": "致力于发展融合三维构象空间、药效团与分子相互作用机制的机器学习方法，构建面向药物化学的分子表征与生成基础模型。研究涵盖小分子药物发现及蛋白–配体、蛋白–蛋白与 RNA–配体相互作用建模，并积极拓展基于表型与多靶点协同的理性药物设计。",
       "affiliationHtml": "<strong>博士后研究员</strong>，中国医学科学院系统医学研究院 / 苏州系统医学研究所 · 合作导师：张阳教授（新加坡国立大学） · 博士：上海科技大学（白芳教授）",
-      "ctaPublications": "全部论文 (35)",
+      "ctaPublications": "全部论文 (36)",
       "portraitAlt": "王林个人肖像",
       "profilePositionLabel": "职务",
       "profilePositionValue": "博士后 · 医科院系统院",
       "profileLocationLabel": "坐标",
       "profileLocationValue": "中国 · 苏州",
       "profileEmailLabel": "邮箱",
-      "statPapersValue": "35",
+      "statPapersValue": "36",
       "statPapersLabel": "同行评审论文与专著",
       "statPapersNote": "其中第一、共一或共通讯作者 15 篇（2020–2026）",
       "statModelsValue": "2",
@@ -231,12 +231,12 @@
     "pubs": {
       "eyebrow": "精选目录",
       "title": "发表论文",
-      "subtitle": "2020–2026 年共发表同行评审论文及专著章节 35 篇，其中第一作者、共同一作或共同通讯作者 15 篇。",
+      "subtitle": "2020–2026 年共发表同行评审论文及专著章节 36 篇，其中第一作者、共同一作或共同通讯作者 15 篇。",
       "tabSelected": "代表论文 (8)",
       "tabAlgorithms": "算法与基础模型 (9)",
       "tabApplications": "药物发现与机制研究 (8)",
-      "viewAll": "查看全部 35 篇论文 →",
-      "ctaFull": "检索全部 35 篇论文与 BibTeX"
+      "viewAll": "查看全部 36 篇论文 →",
+      "ctaFull": "检索全部 36 篇论文与 BibTeX"
     },
     "tools": {
       "eyebrow": "社区开源工具",

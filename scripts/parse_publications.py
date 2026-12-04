@@ -15,6 +15,7 @@ from pathlib import Path
 
 
 KNOWN_DOIS = {
+    "wan2026dksa": "10.1128/spectrum.01949-26",
     "jin2020structure": "10.1038/s41586-020-2223-y",
     "liu2026integrating": "10.1038/s42004-026-02115-2",
     "wang2022ppi": "10.1021/acs.jcim.2c01033",
@@ -56,6 +57,7 @@ KNOWN_DOIS = {
 # Each publication has one primary research category so filters remain
 # mutually exclusive and do not depend on ambiguous title keywords.
 PUBLICATION_CATEGORIES = {
+    "wan2026dksa": "drug_discovery",
     "wang2026cocobind": "structural_bioinformatics",
     "liu2026integrating": "protein_ligand_modeling",
     "wang2026learned": "structural_bioinformatics",

@@ -6,7 +6,7 @@
     },
     "publications": {
       "title": "Publications — Lin Wang",
-      "description": "Complete peer-reviewed publication archive of Lin Wang (35 works, 2020–2026) with topic filters, search, and BibTeX citations."
+      "description": "Complete peer-reviewed publication archive of Lin Wang (36 works, 2020–2026) with topic filters, search, and BibTeX citations."
     },
     "notFound": {
       "title": "Page Not Found — Lin Wang",
@@ -59,14 +59,14 @@
       "titleHtml": "Lin Wang <span class=\"hero-name-alt\" lang=\"zh\">王林</span>",
       "statement": "I develop machine-learning methods that bring chemical knowledge — conformations, pharmacophores, and molecular interactions — into molecular representation and drug design. My work spans small-molecule discovery and protein–ligand, protein–protein, and RNA–ligand interaction modeling, with emerging directions in phenotype-based and multi-target drug design.",
       "affiliationHtml": "<strong>Postdoctoral Researcher</strong>, Institute of Systems Medicine, Chinese Academy of Medical Sciences (Suzhou) · Supervised by Prof. Yang Zhang (NUS) · Ph.D., ShanghaiTech University (Prof. Fang Bai)",
-      "ctaPublications": "Publications (35)",
+      "ctaPublications": "Publications (36)",
       "portraitAlt": "Portrait of Lin Wang",
       "profilePositionLabel": "Role",
       "profilePositionValue": "Postdoc, CAMS / ISM",
       "profileLocationLabel": "Base",
       "profileLocationValue": "Suzhou, China",
       "profileEmailLabel": "Email",
-      "statPapersValue": "35",
+      "statPapersValue": "36",
       "statPapersLabel": "Peer-reviewed publications",
       "statPapersNote": "15 first, co-first, or co-corresponding (2020–2026)",
       "statModelsValue": "2",
@@ -231,12 +231,12 @@
     "pubs": {
       "eyebrow": "Selected Record",
       "title": "Publications",
-      "subtitle": "35 peer-reviewed papers and book chapters (2020–2026), including 15 as first, co-first, or co-corresponding author.",
+      "subtitle": "36 peer-reviewed papers and book chapters (2020–2026), including 15 as first, co-first, or co-corresponding author.",
       "tabSelected": "Selected (8)",
       "tabAlgorithms": "Algorithms & Models (9)",
       "tabApplications": "Drug Discovery & Biology (8)",
-      "viewAll": "Browse full archive (35) →",
-      "ctaFull": "Search all 35 publications"
+      "viewAll": "Browse full archive (36) →",
+      "ctaFull": "Search all 36 publications"
     },
     "tools": {
       "eyebrow": "Community Infrastructure",

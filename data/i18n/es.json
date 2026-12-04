@@ -6,7 +6,7 @@
     },
     "publications": {
       "title": "Publicaciones — Lin Wang",
-      "description": "Archivo completo de publicaciones de Lin Wang (35 trabajos, 2020–2026) con filtros temáticos, búsqueda y citas BibTeX."
+      "description": "Archivo completo de publicaciones de Lin Wang (36 trabajos, 2020–2026) con filtros temáticos, búsqueda y citas BibTeX."
     },
     "notFound": {
       "title": "Página no encontrada — Lin Wang",
@@ -59,14 +59,14 @@
       "titleHtml": "Lin Wang <span class=\"hero-name-alt\" lang=\"zh\">王林</span>",
       "statement": "Desarrollo métodos de aprendizaje automático que integran el conocimiento químico —conformaciones, farmacóforos e interacciones moleculares— en la representación molecular y el diseño de fármacos. Mi investigación abarca el descubrimiento de moléculas pequeñas y el modelado de interacciones proteína–ligando, proteína–proteína y ARN–ligando, con nuevas líneas en diseño fenotípico y multidiana.",
       "affiliationHtml": "<strong>Investigador posdoctoral</strong>, Institute of Systems Medicine, Chinese Academy of Medical Sciences (Suzhou) · Supervisado por el Prof. Yang Zhang (NUS) · Doctorado, ShanghaiTech University (Prof. Fang Bai)",
-      "ctaPublications": "Publicaciones (35)",
+      "ctaPublications": "Publicaciones (36)",
       "portraitAlt": "Retrato de Lin Wang",
       "profilePositionLabel": "Cargo",
       "profilePositionValue": "Posdoc, CAMS / ISM",
       "profileLocationLabel": "Sede",
       "profileLocationValue": "Suzhou, China",
       "profileEmailLabel": "Correo",
-      "statPapersValue": "35",
+      "statPapersValue": "36",
       "statPapersLabel": "Publicaciones revisadas por pares",
       "statPapersNote": "15 como primer, co-primer o co-correspondiente (2020–2026)",
       "statModelsValue": "2",
@@ -231,12 +231,12 @@
     "pubs": {
       "eyebrow": "Selección",
       "title": "Publicaciones",
-      "subtitle": "35 artículos revisados por pares y capítulos de libro (2020–2026), incluidos 15 como primer, co-primer o co-correspondiente.",
+      "subtitle": "36 artículos revisados por pares y capítulos de libro (2020–2026), incluidos 15 como primer, co-primer o co-correspondiente.",
       "tabSelected": "Destacadas (8)",
       "tabAlgorithms": "Algoritmos y Modelos (9)",
       "tabApplications": "Descubrimiento y Biología (8)",
-      "viewAll": "Ver archivo completo (35) →",
-      "ctaFull": "Buscar en las 35 publicaciones"
+      "viewAll": "Ver archivo completo (36) →",
+      "ctaFull": "Buscar en las 36 publicaciones"
     },
     "tools": {
       "eyebrow": "Infraestructura comunitaria",

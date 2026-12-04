@@ -6,7 +6,7 @@
     },
     "publications": {
       "title": "Publications — Lin Wang",
-      "description": "Archive complète des publications de Lin Wang (35 travaux, 2020–2026) avec filtres thématiques, recherche et citations BibTeX."
+      "description": "Archive complète des publications de Lin Wang (36 travaux, 2020–2026) avec filtres thématiques, recherche et citations BibTeX."
     },
     "notFound": {
       "title": "Page introuvable — Lin Wang",
@@ -59,14 +59,14 @@
       "titleHtml": "Lin Wang <span class=\"hero-name-alt\" lang=\"zh\">王林</span>",
       "statement": "Je développe des méthodes d'apprentissage automatique qui intègrent les connaissances chimiques — conformations, pharmacophores et interactions moléculaires — dans la représentation moléculaire et la conception de médicaments. Mes travaux couvrent la découverte de petites molécules ainsi que la modélisation des interactions protéine–ligand, protéine–protéine et ARN–ligand, avec de nouvelles orientations vers la découverte phénotypique et multicible.",
       "affiliationHtml": "<strong>Chercheur postdoctoral</strong>, Institute of Systems Medicine, Chinese Academy of Medical Sciences (Suzhou) · Supervisé par le Pr Yang Zhang (NUS) · Doctorat, ShanghaiTech University (Pr Fang Bai)",
-      "ctaPublications": "Publications (35)",
+      "ctaPublications": "Publications (36)",
       "portraitAlt": "Portrait de Lin Wang",
       "profilePositionLabel": "Poste",
       "profilePositionValue": "Postdoc, CAMS / ISM",
       "profileLocationLabel": "Lieu",
       "profileLocationValue": "Suzhou, Chine",
       "profileEmailLabel": "E-mail",
-      "statPapersValue": "35",
+      "statPapersValue": "36",
       "statPapersLabel": "Publications évaluées par les pairs",
       "statPapersNote": "15 comme premier, co-premier ou co-correspondant (2020–2026)",
       "statModelsValue": "2",
@@ -231,12 +231,12 @@
     "pubs": {
       "eyebrow": "Sélection",
       "title": "Publications",
-      "subtitle": "35 articles évalués par les pairs et chapitres d'ouvrage (2020–2026), dont 15 comme premier, co-premier ou co-correspondant.",
+      "subtitle": "36 articles évalués par les pairs et chapitres d'ouvrage (2020–2026), dont 15 comme premier, co-premier ou co-correspondant.",
       "tabSelected": "Sélection (8)",
       "tabAlgorithms": "Algorithmes & Modèles (9)",
       "tabApplications": "Découverte & Biologie (8)",
-      "viewAll": "Parcourir l'archive complète (35) →",
-      "ctaFull": "Rechercher parmi les 35 publications"
+      "viewAll": "Parcourir l'archive complète (36) →",
+      "ctaFull": "Rechercher parmi les 36 publications"
     },
     "tools": {
       "eyebrow": "Infrastructure communautaire",

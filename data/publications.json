@@ -36,6 +36,40 @@
     "url": "https://doi.org/10.1021/acs.jmedchem.6c00902"
   },
   {
+    "id": "wan2026dksa",
+    "type": "journal article",
+    "title": "DksA regulates intestinal colonization of Klebsiella pneumoniae through metabolic plasticity",
+    "authors": [
+      "Jia Wan",
+      "Yixuan Wang",
+      "Lin Wang",
+      "Yaxin Li",
+      "Shun Xiong",
+      "Xiakun Chu",
+      "Dianrong Zhou",
+      "Jiachen Li",
+      "Meisong Li",
+      "Xue Xia",
+      "Wenli Wang",
+      "Meiting Yang",
+      "Weiqing Liu",
+      "Yiwu Wen",
+      "Zhilang Qiu",
+      "Siyuan Feng",
+      "Guo-Bao Tian"
+    ],
+    "venue": "Microbiology Spectrum",
+    "year": 2026,
+    "volume": "14",
+    "issue": "12",
+    "pages": "e01949-26",
+    "topics": [
+      "drug_discovery"
+    ],
+    "doi": "10.1128/spectrum.01949-26",
+    "url": "https://doi.org/10.1128/spectrum.01949-26"
+  },
+  {
     "id": "liu2026integrating",
     "type": "journal article",
     "title": "Integrating chemical priors and physical laws to mitigate hallucinations in structure-based drug design",
